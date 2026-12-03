@@ -7,6 +7,8 @@ Comptes rendus de travaux pratiques de services réseaux avancés, accompagnés 
 
 ## Rapports
 
+Le [rapport global](RAPPORT-GLOBAL.md) réunit tous les TP et leurs captures dans un seul document.
+
 | TP | Rapport | État |
 | --- | --- | --- |
 | SSH | [Installation, authentification et tunnels](ssh/README.md) | Compte rendu avec captures |
